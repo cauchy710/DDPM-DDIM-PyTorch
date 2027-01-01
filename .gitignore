@@ -1,0 +1,17 @@
+# Only publish reviewed project files
+/*
+!/.gitignore
+!/README.md
+!/constant.py
+!/main.py
+!/model.py
+!/diffusion.py
+!/ddpm_cifar10_ema.pt
+!/show/
+/show/*
+!/show/ddpm.md
+!/show/samples.png
+!/noise/
+/noise/*
+!/noise/learn.py
+!/noise/forward.png
